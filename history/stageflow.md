@@ -1,5 +1,31 @@
 # StageFlow — Notes de version / Release notes
 
+## v2027.1.28 · 2026-11-28 · unspecified · original
+
+# StageFlow 2027.1.28 — Windows
+
+## Français
+
+Cette version est disponible sous Windows x64. La version macOS publiée est [2027.1.27](https://github.com/Mamat79/StageFlow/releases/tag/v2027.1.27).
+
+- **Optimiser les patchs…**, à côté de **Importer des fiches…**, compare les patchs de plusieurs groupes, qu’ils aient été importés ou saisis à la main.
+- Choisissez les groupes, un patch de référence si besoin et les options : paires communes entre groupes, stéréo gauche impaire/droite paire, microphonie et côté scène. L’aperçu explique les déplacements et signale les paires indisponibles. Vous pouvez verrouiller les entrées déjà câblées.
+- Les variantes de micro sont présentées avec les demandes d’origine. Gardez les modèles de chaque groupe, choisissez un modèle commun ou saisissez le vôtre.
+- **Restaurer un groupe…** rétablit uniquement son patch d’origine. Les autres groupes conservent leurs modifications. Le classeur Excel et la liste de matériel utilisent le patch actif.
+- L’optimisation s’exécute localement sur un projet modifiable, LIVE arrêté. Vérifiez les brouillons des fiches techniques avant optimisation. Les libellés d’entrée génériques sont signalés et maintenus en place.
+
+## English
+
+This release is available for Windows x64. The current macOS release is [2027.1.27](https://github.com/Mamat79/StageFlow/releases/tag/v2027.1.27).
+
+- **Optimize patches…**, next to **Import technical riders…**, compares patches across selected bands, whether the patches came from riders or were entered manually.
+- Choose the bands, optionally select a reference patch, and set your options: shared input numbers, odd-left/even-right stereo, microphone choices and stage position. The preview explains moves and flags unavailable inputs. You can lock inputs that are already wired.
+- Microphone choices show each band’s original request. Keep each band’s microphone, choose a shared model, or enter your own.
+- **Restore a group…** restores only that group’s original patch. Other groups keep their changes. Excel exports and equipment lists use the active patch.
+- Optimization runs locally on an editable project with LIVE stopped. Review rider drafts before optimizing. Generic input labels are flagged and kept in place.
+
+Source : https://github.com/Mamat79/StageFlow/releases/tag/v2027.1.28
+
 ## v2027.1.27 · 2026-11-22 · unspecified · original
 
 # StageFlow 2027.1.27 pour macOS / for macOS
