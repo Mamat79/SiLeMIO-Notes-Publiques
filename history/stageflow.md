@@ -1,5 +1,23 @@
 # StageFlow — Notes de version / Release notes
 
+## v2027.1.29 · 2026-11-29 · unspecified · original
+
+# StageFlow 2027.1.29 — Windows
+
+## Français
+
+- Renforcement du verrouillage des projets StageFlow lors d’écritures simultanées.
+- En session LIVE, les transferts de fichiers respectent des limites par projet, session et logiciel. StageFlow conserve aussi une réserve d’espace libre sur le poste qui héberge la session. Un transfert qui dépasse une limite est refusé sans modifier le projet.
+- La commande **Optimiser les patchs…** et la restauration du patch d’origine d’un seul groupe restent disponibles.
+
+## English
+
+- Strengthened StageFlow project locking during concurrent writes.
+- During a LIVE session, file transfers respect per-project, per-session and per-application limits. StageFlow also keeps storage space in reserve on the host computer. If a transfer exceeds a limit, StageFlow rejects it without changing the project.
+- **Optimize patches…** and the option to restore a single band’s original patch remain available.
+
+Source : https://github.com/Mamat79/StageFlow/releases/tag/v2027.1.29
+
 ## v2027.1.28 · 2026-11-28 · unspecified · original
 
 # StageFlow 2027.1.28 — Windows
