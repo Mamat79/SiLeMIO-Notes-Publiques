@@ -1,5 +1,59 @@
 # StageMon — Notes de version / Release notes
 
+## v2027.1.9 · 2026-11-29 · unspecified · en
+
+# StageMon 2027.1.9 — Windows
+
+This version strengthens validation of projects and cached StageFlow data, and
+the access checks for OSC and local remote control. For network OSC, explicitly
+configure the controller's IPv4 address. Legacy OSC listens on loopback only.
+
+StageMon includes a 30-day full trial. After the trial, a licence is required
+the next time you start StageMon. An open session can continue until it is
+closed. The perpetual licence costs €49 including VAT. Initial activation
+requires an internet connection. Existing valid licences and projects remain
+usable.
+
+This release is for Windows.
+
+Source : https://github.com/Mamat79/StageMon/releases/tag/v2027.1.9
+
+## v2027.1.9 · 2026-11-29 · unspecified · fr
+
+# StageMon 2027.1.9 — Windows
+
+Cette version renforce la validation des projets et des données StageFlow mises
+en cache, ainsi que les contrôles d’accès à OSC et à la télécommande locale.
+En mode OSC réseau, configurez explicitement l’adresse IPv4 du contrôleur.
+Le mode OSC historique écoute uniquement sur la boucle locale.
+
+StageMon offre 30 jours d’essai complet. Passé ce délai, une licence est requise
+au prochain démarrage. Une session ouverte peut se poursuivre jusqu’à sa
+fermeture. La licence permanente coûte 49 € TTC. L’activation initiale nécessite
+Internet. Les licences valides et les projets existants restent utilisables.
+
+Cette livraison concerne Windows.
+
+Source : https://github.com/Mamat79/StageMon/releases/tag/v2027.1.9
+
+## v2027.1.9 · 2026-11-29 · unspecified · original
+
+# StageMon 2027.1.9 — Windows
+
+Cette version renforce la validation des projets et des données StageFlow mises
+en cache, ainsi que les contrôles d’accès à OSC et à la télécommande locale.
+En mode OSC réseau, configurez explicitement l’adresse IPv4 du contrôleur.
+Le mode OSC historique écoute uniquement sur la boucle locale.
+
+StageMon offre 30 jours d’essai complet. Passé ce délai, une licence est requise
+au prochain démarrage. Une session ouverte peut se poursuivre jusqu’à sa
+fermeture. La licence permanente coûte 49 € TTC. L’activation initiale nécessite
+Internet. Les licences valides et les projets existants restent utilisables.
+
+Cette livraison concerne Windows.
+
+Source : https://github.com/Mamat79/StageMon/releases/tag/v2027.1.9
+
 ## v2027.1.8 · 2026-11-18 · macos · en
 
 # StageMon 2027.1.8 — macOS

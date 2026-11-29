@@ -1,5 +1,38 @@
 [
   {
+    "releaseId": "462759554",
+    "tag": "v2027.1.9",
+    "source": "https://github.com/Mamat79/StageMon/releases/tag/v2027.1.9",
+    "publishedAt": "2026-11-29T23:50:59Z",
+    "observedAt": "2026-11-29T23:52:15.836Z",
+    "locale": "en",
+    "platform": "unspecified",
+    "text": "# StageMon 2027.1.9 — Windows\n\nThis version strengthens validation of projects and cached StageFlow data, and\nthe access checks for OSC and local remote control. For network OSC, explicitly\nconfigure the controller's IPv4 address. Legacy OSC listens on loopback only.\n\nStageMon includes a 30-day full trial. After the trial, a licence is required\nthe next time you start StageMon. An open session can continue until it is\nclosed. The perpetual licence costs €49 including VAT. Initial activation\nrequires an internet connection. Existing valid licences and projects remain\nusable.\n\nThis release is for Windows.",
+    "contentSha256": "35d7bd52b74da334d0981e26070e15ff1297041e001b8e26c931e8ed6758015a"
+  },
+  {
+    "releaseId": "462759554",
+    "tag": "v2027.1.9",
+    "source": "https://github.com/Mamat79/StageMon/releases/tag/v2027.1.9",
+    "publishedAt": "2026-11-29T23:50:59Z",
+    "observedAt": "2026-11-29T23:52:15.836Z",
+    "locale": "fr",
+    "platform": "unspecified",
+    "text": "# StageMon 2027.1.9 — Windows\n\nCette version renforce la validation des projets et des données StageFlow mises\nen cache, ainsi que les contrôles d’accès à OSC et à la télécommande locale.\nEn mode OSC réseau, configurez explicitement l’adresse IPv4 du contrôleur.\nLe mode OSC historique écoute uniquement sur la boucle locale.\n\nStageMon offre 30 jours d’essai complet. Passé ce délai, une licence est requise\nau prochain démarrage. Une session ouverte peut se poursuivre jusqu’à sa\nfermeture. La licence permanente coûte 49 € TTC. L’activation initiale nécessite\nInternet. Les licences valides et les projets existants restent utilisables.\n\nCette livraison concerne Windows.",
+    "contentSha256": "70c38078ec27502acf62b5df81809e5387daad18efb669d5035985d746bb87c0"
+  },
+  {
+    "releaseId": "462759554",
+    "tag": "v2027.1.9",
+    "source": "https://github.com/Mamat79/StageMon/releases/tag/v2027.1.9",
+    "publishedAt": "2026-11-29T23:50:59Z",
+    "observedAt": "2026-11-29T23:52:15.836Z",
+    "locale": "original",
+    "platform": "unspecified",
+    "text": "# StageMon 2027.1.9 — Windows\n\nCette version renforce la validation des projets et des données StageFlow mises\nen cache, ainsi que les contrôles d’accès à OSC et à la télécommande locale.\nEn mode OSC réseau, configurez explicitement l’adresse IPv4 du contrôleur.\nLe mode OSC historique écoute uniquement sur la boucle locale.\n\nStageMon offre 30 jours d’essai complet. Passé ce délai, une licence est requise\nau prochain démarrage. Une session ouverte peut se poursuivre jusqu’à sa\nfermeture. La licence permanente coûte 49 € TTC. L’activation initiale nécessite\nInternet. Les licences valides et les projets existants restent utilisables.\n\nCette livraison concerne Windows.",
+    "contentSha256": "70c38078ec27502acf62b5df81809e5387daad18efb669d5035985d746bb87c0"
+  },
+  {
     "releaseId": "449747309",
     "tag": "v2027.1.8",
     "source": "https://github.com/Mamat79/StageMon/releases/tag/v2027.1.8",
