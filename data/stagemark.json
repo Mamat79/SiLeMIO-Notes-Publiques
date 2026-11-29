@@ -1,5 +1,16 @@
 [
   {
+    "releaseId": "462724720",
+    "tag": "v2027.1.18",
+    "source": "https://github.com/Mamat79/StageMark/releases/tag/v2027.1.18",
+    "publishedAt": "2026-11-29T22:45:42Z",
+    "observedAt": "2026-11-29T22:46:10.961Z",
+    "locale": "original",
+    "platform": "unspecified",
+    "text": "# StageMark 2027.1.18 · Windows\n\n## Français\n\n- StageMark vérifie la taille et la complexité des projets et des images de référence avant de les charger. L’enregistrement des projets natifs vérifie aussi que le dossier cible reste celui qui a été ouvert.\n- Les commandes OSC sont reçues depuis le même ordinateur. Configurez la télécommande locale sur `127.0.0.1`.\n- Les connexions du compagnon AR sont limitées et libérées si elles deviennent inactives. Les fonctions de StageFlow LIVE, les plans par groupe et les réglages Rider restent disponibles.\n\n## English\n\n- StageMark checks the size and complexity of projects and reference images before loading them. Saving a native project also checks that the destination is still the directory originally opened.\n- OSC commands are accepted from the same computer. Set your local controller to `127.0.0.1`.\n- AR companion connections are limited and released when inactive. StageFlow LIVE, group plans and rider controls remain available.",
+    "contentSha256": "037a958a905d23a192d426edfa18632c2c3befe24fb11583fdb67d9b6375e54e"
+  },
+  {
     "releaseId": "454507309",
     "tag": "v2027.1.17",
     "source": "https://github.com/Mamat79/StageMark/releases/tag/v2027.1.17",
