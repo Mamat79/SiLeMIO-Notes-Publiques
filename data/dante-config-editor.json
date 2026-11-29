@@ -1,5 +1,38 @@
 [
   {
+    "releaseId": "462733951",
+    "tag": "v2027.3.4",
+    "source": "https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.4",
+    "publishedAt": "2026-11-29T23:02:13Z",
+    "observedAt": "2026-11-29T23:06:05.435Z",
+    "locale": "en",
+    "platform": "unspecified",
+    "text": "# Dante Config Editor 2027.3.4 (Windows)\n\n- Stronger verification keeps the downloaded update protected through its launch decision, without silent updates.\n- Bounded archive and bank-image reads; a separate authenticated catalog retains current banks and compatibility with existing clients.\n- Local StageFlow saves retain writes relative to a verified directory; Yamaha CL/QL channel-label exports are preserved.\n- Release preparation and build tools are bound to explicit source revisions and digests.\n- Offline, online and mixed Dante workflows remain as in 2027.3.3. This independent Windows release does not change StageFlow LIVE transport; HTTPS migration requires a coordinated delivery.\n- Historical license-service changes are prepared separately; desktop installation does not alter central checkout, prices or existing licenses.",
+    "contentSha256": "d356e5284baabb81dfc44434327db673062c60626dda0f4d48587b59f18d4af0"
+  },
+  {
+    "releaseId": "462733951",
+    "tag": "v2027.3.4",
+    "source": "https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.4",
+    "publishedAt": "2026-11-29T23:02:13Z",
+    "observedAt": "2026-11-29T23:06:05.435Z",
+    "locale": "fr",
+    "platform": "unspecified",
+    "text": "# Dante Config Editor 2027.3.4 (Windows)\n\n- Vérification renforcée du fichier de mise à jour jusqu’à son lancement, sans mise à jour silencieuse.\n- Import et lecture des archives et images de banques bornés ; catalogue authentifié distinct conservant les banques actuelles et la compatibilité des clients existants.\n- Sauvegardes StageFlow locales conservées avec écritures relatives au répertoire vérifié ; exports de noms Yamaha CL/QL conservés.\n- Préparation des publications et des outils de fabrication liée à des sources et empreintes explicites.\n- Les parcours Dante hors ligne, en ligne et mixtes restent ceux de la 2027.3.3. Cette livraison Windows indépendante ne change pas le protocole StageFlow LIVE ; sa migration HTTPS sera livrée de façon coordonnée.\n- Les modifications du service historique de licences sont préparées séparément ; la boutique centrale, les prix et les licences existantes ne sont pas modifiés par l’installation desktop.",
+    "contentSha256": "7400c1092b6504156d83ec8fb33248e81bcc9f185089c4cac8d1679465c7ffb1"
+  },
+  {
+    "releaseId": "462733951",
+    "tag": "v2027.3.4",
+    "source": "https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.4",
+    "publishedAt": "2026-11-29T23:02:13Z",
+    "observedAt": "2026-11-29T23:06:05.435Z",
+    "locale": "original",
+    "platform": "unspecified",
+    "text": "# Dante Config Editor 2027.3.4 (Windows)\n\n- Vérification renforcée du fichier de mise à jour jusqu’à son lancement, sans mise à jour silencieuse.\n- Import et lecture des archives et images de banques bornés ; catalogue authentifié distinct conservant les banques actuelles et la compatibilité des clients existants.\n- Sauvegardes StageFlow locales conservées avec écritures relatives au répertoire vérifié ; exports de noms Yamaha CL/QL conservés.\n- Préparation des publications et des outils de fabrication liée à des sources et empreintes explicites.\n- Les parcours Dante hors ligne, en ligne et mixtes restent ceux de la 2027.3.3. Cette livraison Windows indépendante ne change pas le protocole StageFlow LIVE ; sa migration HTTPS sera livrée de façon coordonnée.\n- Les modifications du service historique de licences sont préparées séparément ; la boutique centrale, les prix et les licences existantes ne sont pas modifiés par l’installation desktop.",
+    "contentSha256": "7400c1092b6504156d83ec8fb33248e81bcc9f185089c4cac8d1679465c7ffb1"
+  },
+  {
     "releaseId": "458153293",
     "tag": "v2027.3.3",
     "source": "https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.3",

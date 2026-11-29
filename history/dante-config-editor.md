@@ -1,5 +1,44 @@
 # Dante Config Editor — Notes de version / Release notes
 
+## v2027.3.4 · 2026-11-29 · unspecified · en
+
+# Dante Config Editor 2027.3.4 (Windows)
+
+- Stronger verification keeps the downloaded update protected through its launch decision, without silent updates.
+- Bounded archive and bank-image reads; a separate authenticated catalog retains current banks and compatibility with existing clients.
+- Local StageFlow saves retain writes relative to a verified directory; Yamaha CL/QL channel-label exports are preserved.
+- Release preparation and build tools are bound to explicit source revisions and digests.
+- Offline, online and mixed Dante workflows remain as in 2027.3.3. This independent Windows release does not change StageFlow LIVE transport; HTTPS migration requires a coordinated delivery.
+- Historical license-service changes are prepared separately; desktop installation does not alter central checkout, prices or existing licenses.
+
+Source : https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.4
+
+## v2027.3.4 · 2026-11-29 · unspecified · fr
+
+# Dante Config Editor 2027.3.4 (Windows)
+
+- Vérification renforcée du fichier de mise à jour jusqu’à son lancement, sans mise à jour silencieuse.
+- Import et lecture des archives et images de banques bornés ; catalogue authentifié distinct conservant les banques actuelles et la compatibilité des clients existants.
+- Sauvegardes StageFlow locales conservées avec écritures relatives au répertoire vérifié ; exports de noms Yamaha CL/QL conservés.
+- Préparation des publications et des outils de fabrication liée à des sources et empreintes explicites.
+- Les parcours Dante hors ligne, en ligne et mixtes restent ceux de la 2027.3.3. Cette livraison Windows indépendante ne change pas le protocole StageFlow LIVE ; sa migration HTTPS sera livrée de façon coordonnée.
+- Les modifications du service historique de licences sont préparées séparément ; la boutique centrale, les prix et les licences existantes ne sont pas modifiés par l’installation desktop.
+
+Source : https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.4
+
+## v2027.3.4 · 2026-11-29 · unspecified · original
+
+# Dante Config Editor 2027.3.4 (Windows)
+
+- Vérification renforcée du fichier de mise à jour jusqu’à son lancement, sans mise à jour silencieuse.
+- Import et lecture des archives et images de banques bornés ; catalogue authentifié distinct conservant les banques actuelles et la compatibilité des clients existants.
+- Sauvegardes StageFlow locales conservées avec écritures relatives au répertoire vérifié ; exports de noms Yamaha CL/QL conservés.
+- Préparation des publications et des outils de fabrication liée à des sources et empreintes explicites.
+- Les parcours Dante hors ligne, en ligne et mixtes restent ceux de la 2027.3.3. Cette livraison Windows indépendante ne change pas le protocole StageFlow LIVE ; sa migration HTTPS sera livrée de façon coordonnée.
+- Les modifications du service historique de licences sont préparées séparément ; la boutique centrale, les prix et les licences existantes ne sont pas modifiés par l’installation desktop.
+
+Source : https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.4
+
 ## v2027.3.3 · 2026-11-25 · unspecified · original
 
 # Dante Config Editor 2027.3.3 (Windows / macOS)
