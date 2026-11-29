@@ -1,5 +1,16 @@
 [
   {
+    "releaseId": "462712071",
+    "tag": "v2027.9.2",
+    "source": "https://github.com/Mamat79/SiLeMIO-Larsen/releases/tag/v2027.9.2",
+    "publishedAt": "2026-11-29T22:26:44Z",
+    "observedAt": "2026-11-29T22:29:49.405Z",
+    "locale": "original",
+    "platform": "unspecified",
+    "text": "## Français\n\n- Sécurise l’ouverture des sessions et presets de Larsen Lupin.\n- Préserve les réglages, les projets existants et le fonctionnement des licences.\n- Windows x64 : application autonome et VST3.\n- macOS universel : AU et VST3 2027.9.2, application autonome 2027.9.\n\n## English\n\n- Hardens session and preset loading in Larsen Lupin.\n- Preserves existing projects, preferences and licensing behaviour.\n- Windows x64: standalone and VST3.\n- macOS universal: AU and VST3 2027.9.2, standalone 2027.9.",
+    "contentSha256": "6ca9d47dfcba4f4c18bb65852932be8edab3246510f2d7b28593b33ca98f4f13"
+  },
+  {
     "releaseId": "461076242",
     "tag": "v2027.9.1",
     "source": "https://github.com/Mamat79/SiLeMIO-Larsen/releases/tag/v2027.9.1",

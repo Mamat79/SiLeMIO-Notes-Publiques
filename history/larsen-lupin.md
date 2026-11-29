@@ -1,5 +1,23 @@
 # Larsen Lupin — Notes de version / Release notes
 
+## v2027.9.2 · 2026-11-29 · unspecified · original
+
+## Français
+
+- Sécurise l’ouverture des sessions et presets de Larsen Lupin.
+- Préserve les réglages, les projets existants et le fonctionnement des licences.
+- Windows x64 : application autonome et VST3.
+- macOS universel : AU et VST3 2027.9.2, application autonome 2027.9.
+
+## English
+
+- Hardens session and preset loading in Larsen Lupin.
+- Preserves existing projects, preferences and licensing behaviour.
+- Windows x64: standalone and VST3.
+- macOS universal: AU and VST3 2027.9.2, standalone 2027.9.
+
+Source : https://github.com/Mamat79/SiLeMIO-Larsen/releases/tag/v2027.9.2
+
 ## v2027.9.1 · 2026-11-27 · unspecified · original
 
 ## Français
