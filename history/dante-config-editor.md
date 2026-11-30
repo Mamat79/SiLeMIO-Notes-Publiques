@@ -1,5 +1,41 @@
 # Dante Config Editor — Notes de version / Release notes
 
+## v2027.3.6 · 2026-11-30 · unspecified · en
+
+## 2027.3.6 — Windows meter reception
+
+- Fixed retrieval of the MAC address for the exact selected Windows Dante adapter. Missing adapter identity previously prevented detailed meter requests from being sent.
+- Confirmed by the user on a Yamaha QL1: detailed levels received on UDP 8752 with visible dBFS readings. This does not qualify every device model on the network.
+- Devices may provide detailed levels, signal presence only, or no level data. This correction does not change audio subscriptions or device settings.
+
+Windows publication; macOS remains 2027.3.3 until the new DMGs are qualified and published.
+
+Source : https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.6
+
+## v2027.3.6 · 2026-11-30 · unspecified · fr
+
+## 2027.3.6 — réception des niveaux sous Windows
+
+- Correction de la lecture de l’adresse MAC de la carte correspondant exactement à l’interface Dante choisie sous Windows. L’absence de cette information empêchait la demande de vu-mètres détaillés d’être envoyée.
+- Vérification réelle par l’utilisateur sur une Yamaha QL1 : niveaux détaillés reçus sur UDP 8752 et valeurs en dBFS visibles. Cette validation ne couvre pas tous les modèles du réseau.
+- Les appareils peuvent fournir des niveaux détaillés, la seule présence de signal, ou aucune donnée de niveau. Les patchs et réglages audio ne sont pas modifiés par cette correction.
+
+Publication Windows ; macOS reste en 2027.3.3 jusqu’à qualification et publication des nouveaux DMG.
+
+Source : https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.6
+
+## v2027.3.6 · 2026-11-30 · unspecified · original
+
+## 2027.3.6 — réception des niveaux sous Windows
+
+- Correction de la lecture de l’adresse MAC de la carte correspondant exactement à l’interface Dante choisie sous Windows. L’absence de cette information empêchait la demande de vu-mètres détaillés d’être envoyée.
+- Vérification réelle par l’utilisateur sur une Yamaha QL1 : niveaux détaillés reçus sur UDP 8752 et valeurs en dBFS visibles. Cette validation ne couvre pas tous les modèles du réseau.
+- Les appareils peuvent fournir des niveaux détaillés, la seule présence de signal, ou aucune donnée de niveau. Les patchs et réglages audio ne sont pas modifiés par cette correction.
+
+Publication Windows ; macOS reste en 2027.3.3 jusqu’à qualification et publication des nouveaux DMG.
+
+Source : https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.6
+
 ## v2027.3.5 · 2026-11-30 · unspecified · en
 
 ## 2027.3.5 — meters and safe global disconnect
