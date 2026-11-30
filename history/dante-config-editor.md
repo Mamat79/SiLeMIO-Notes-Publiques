@@ -1,5 +1,44 @@
 # Dante Config Editor — Notes de version / Release notes
 
+## v2027.3.5 · 2026-11-30 · unspecified · en
+
+## 2027.3.5 — meters and safe global disconnect
+
+- Meters: UDP port and reception status in device details, automatic fallback port, bounded first-reply recovery and cache refresh without changing audio subscriptions.
+- Global disconnect: mandatory confirmation defaulting to No; explicit undo of confirmed removals only, without replacing concurrent subscriptions.
+- Latency: source device and receiver channels for observed flows; missing attribution remains explicit.
+- Validated with synthetic data. Meter reception on real Dante hardware remains unqualified; these tests changed no real network configuration.
+
+This publication covers Windows. macOS downloads remain at 2027.3.3 until the new DMGs have been qualified.
+
+Source : https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.5
+
+## v2027.3.5 · 2026-11-30 · unspecified · fr
+
+## 2027.3.5 — vu-mètres et sécurité du dépatch
+
+- Vu-mètres : port UDP et état de réception dans la fiche, port de secours automatique, récupération limitée des premières réponses perdues et rafraîchissement du cache sans modifier les abonnements audio.
+- Dépatch global : confirmation obligatoire avec Non par défaut ; annulation explicite des seules suppressions confirmées, sans remplacer un abonnement concurrent.
+- Latences : machine source et canaux récepteurs associés au flux lorsque ces informations sont observées ; inconnues signalées.
+- Validation sur données simulées. La réception de niveaux sur un réseau Dante réel reste à qualifier ; aucun réglage du réseau réel n’a été modifié pendant ces tests.
+
+Cette publication concerne Windows. Les téléchargements macOS restent en 2027.3.3 jusqu’à la qualification des nouveaux DMG.
+
+Source : https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.5
+
+## v2027.3.5 · 2026-11-30 · unspecified · original
+
+## 2027.3.5 — vu-mètres et sécurité du dépatch
+
+- Vu-mètres : port UDP et état de réception dans la fiche, port de secours automatique, récupération limitée des premières réponses perdues et rafraîchissement du cache sans modifier les abonnements audio.
+- Dépatch global : confirmation obligatoire avec Non par défaut ; annulation explicite des seules suppressions confirmées, sans remplacer un abonnement concurrent.
+- Latences : machine source et canaux récepteurs associés au flux lorsque ces informations sont observées ; inconnues signalées.
+- Validation sur données simulées. La réception de niveaux sur un réseau Dante réel reste à qualifier ; aucun réglage du réseau réel n’a été modifié pendant ces tests.
+
+Cette publication concerne Windows. Les téléchargements macOS restent en 2027.3.3 jusqu’à la qualification des nouveaux DMG.
+
+Source : https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.5
+
 ## v2027.3.4 · 2026-11-29 · unspecified · en
 
 # Dante Config Editor 2027.3.4 (Windows)

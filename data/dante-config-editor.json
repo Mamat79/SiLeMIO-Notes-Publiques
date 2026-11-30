@@ -1,5 +1,38 @@
 [
   {
+    "releaseId": "463492639",
+    "tag": "v2027.3.5",
+    "source": "https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.5",
+    "publishedAt": "2026-11-30T14:50:44Z",
+    "observedAt": "2026-11-30T14:53:22.582Z",
+    "locale": "en",
+    "platform": "unspecified",
+    "text": "## 2027.3.5 — meters and safe global disconnect\n\n- Meters: UDP port and reception status in device details, automatic fallback port, bounded first-reply recovery and cache refresh without changing audio subscriptions.\n- Global disconnect: mandatory confirmation defaulting to No; explicit undo of confirmed removals only, without replacing concurrent subscriptions.\n- Latency: source device and receiver channels for observed flows; missing attribution remains explicit.\n- Validated with synthetic data. Meter reception on real Dante hardware remains unqualified; these tests changed no real network configuration.\n\nThis publication covers Windows. macOS downloads remain at 2027.3.3 until the new DMGs have been qualified.",
+    "contentSha256": "5c373e550991b1b9012af5aa62ac98a51f8c8f8ed647445736660c7674446b5f"
+  },
+  {
+    "releaseId": "463492639",
+    "tag": "v2027.3.5",
+    "source": "https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.5",
+    "publishedAt": "2026-11-30T14:50:44Z",
+    "observedAt": "2026-11-30T14:53:22.582Z",
+    "locale": "fr",
+    "platform": "unspecified",
+    "text": "## 2027.3.5 — vu-mètres et sécurité du dépatch\n\n- Vu-mètres : port UDP et état de réception dans la fiche, port de secours automatique, récupération limitée des premières réponses perdues et rafraîchissement du cache sans modifier les abonnements audio.\n- Dépatch global : confirmation obligatoire avec Non par défaut ; annulation explicite des seules suppressions confirmées, sans remplacer un abonnement concurrent.\n- Latences : machine source et canaux récepteurs associés au flux lorsque ces informations sont observées ; inconnues signalées.\n- Validation sur données simulées. La réception de niveaux sur un réseau Dante réel reste à qualifier ; aucun réglage du réseau réel n’a été modifié pendant ces tests.\n\nCette publication concerne Windows. Les téléchargements macOS restent en 2027.3.3 jusqu’à la qualification des nouveaux DMG.",
+    "contentSha256": "3701e730e26812acd69dba0b3ae217d9975462bb9519877d4b581b5d19917c92"
+  },
+  {
+    "releaseId": "463492639",
+    "tag": "v2027.3.5",
+    "source": "https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.5",
+    "publishedAt": "2026-11-30T14:50:44Z",
+    "observedAt": "2026-11-30T14:53:22.582Z",
+    "locale": "original",
+    "platform": "unspecified",
+    "text": "## 2027.3.5 — vu-mètres et sécurité du dépatch\n\n- Vu-mètres : port UDP et état de réception dans la fiche, port de secours automatique, récupération limitée des premières réponses perdues et rafraîchissement du cache sans modifier les abonnements audio.\n- Dépatch global : confirmation obligatoire avec Non par défaut ; annulation explicite des seules suppressions confirmées, sans remplacer un abonnement concurrent.\n- Latences : machine source et canaux récepteurs associés au flux lorsque ces informations sont observées ; inconnues signalées.\n- Validation sur données simulées. La réception de niveaux sur un réseau Dante réel reste à qualifier ; aucun réglage du réseau réel n’a été modifié pendant ces tests.\n\nCette publication concerne Windows. Les téléchargements macOS restent en 2027.3.3 jusqu’à la qualification des nouveaux DMG.",
+    "contentSha256": "3701e730e26812acd69dba0b3ae217d9975462bb9519877d4b581b5d19917c92"
+  },
+  {
     "releaseId": "462733951",
     "tag": "v2027.3.4",
     "source": "https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.4",
