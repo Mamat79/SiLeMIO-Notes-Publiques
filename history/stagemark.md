@@ -1,5 +1,17 @@
 # StageMark — Notes de version / Release notes
 
+## v2027.1.19 · 2026-12-01 · unspecified · original
+
+## macOS · Français
+
+- Dans une session StageFlow LIVE, l’éditeur **Modifier le plan partagé** reste ouvert lorsqu’une nouvelle révision arrive pour le même groupe. La saisie en cours est conservée et les déplacements distants s’affichent quand l’éditeur est prêt à les recevoir.
+
+## macOS · English
+
+- In a StageFlow LIVE session, the **Edit shared plan** dialog stays open when a new revision arrives for the same group. Edits in progress are kept, and remote moves appear when the editor is ready to receive them.
+
+Source : https://github.com/Mamat79/StageMark/releases/tag/v2027.1.19
+
 ## v2027.1.18 · 2026-11-29 · unspecified · original
 
 # StageMark 2027.1.18 · Windows et macOS / Windows and macOS
