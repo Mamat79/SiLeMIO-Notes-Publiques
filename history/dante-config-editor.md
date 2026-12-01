@@ -1,5 +1,45 @@
 # Dante Config Editor — Notes de version / Release notes
 
+## v2027.3.6 · 2026-11-30 · unspecified · original
+
+## macOS 2027.3.6 — Apple Silicon et Intel
+
+Les deux éditions macOS 2027.3.6 sont disponibles avec leurs notices et démarrages rapides en français et en anglais.
+
+- Mise à niveau des vu-mètres : port UDP et état de réception accessibles dans la fiche appareil, port de secours automatique et indication explicite en l’absence de données récentes. Les capacités de mesure dépendent de l’appareil.
+- Dépatch global protégé par une confirmation ; rétablissement conditionnel des seules suppressions, sans remplacer un abonnement modifié entre-temps.
+- Attribution des flux de latence à leur machine source et aux canaux RX lorsque les données observées le permettent.
+- Correction des sauvegardes StageFlow sur Apple Silicon : les fichiers restent lisibles et modifiables par leur propriétaire, sans élargir les permissions ni suivre les liens symboliques.
+- Les parcours XML, fusion, renommage, patch hors ligne, en ligne et mixte sont conservés.
+
+Qualification : 1 132 tests moteur, 110 tests d’interface et 25 contrôles de fabrication réussis, aucun échec ni test ignoré. L’édition Apple Silicon a été lancée depuis le DMG monté ; Trousseau, XML/StageFlow et simulation locale vérifiés sans recette visuelle complète. L’édition Intel a été contrôlée statiquement, sans exécution sur un Mac Intel. Aucun matériel Dante physique n’a été utilisé pour cette qualification Mac.
+
+macOS 15 ou ultérieur. Signature ad hoc uniquement : ces DMG ne disposent pas de signature Apple Developer ID ni de notarisation.
+
+## macOS 2027.3.6 — Apple Silicon and Intel
+
+Both macOS 2027.3.6 editions are now available with French and English manuals and quick-start guides.
+
+- Updated meters show their UDP port and reception status in device details, use an automatic fallback port and explicitly identify missing recent data. Metering capabilities depend on the device.
+- Global disconnect requires confirmation; conditional undo restores only the removed subscriptions without replacing concurrent changes.
+- Latency flows identify their source device and receiver channels when observed data supports attribution.
+- Fixed StageFlow saves on Apple Silicon, preserving owner read/write permissions without broadening access or following symbolic links.
+- XML, merge, rename, offline, online and mixed patch workflows are retained.
+
+Qualification: 1,132 engine tests, 110 interface tests and 25 tooling checks passed, with no failures or skipped tests. Apple Silicon was launched from the mounted DMG; native Keychain, XML/StageFlow and local simulation were checked without full visual acceptance. Intel received static verification only, without execution on an Intel Mac. No physical Dante hardware was used for this Mac qualification.
+
+Requires macOS 15 or later. Ad-hoc signing only: these DMGs do not have an Apple Developer ID signature or notarization.
+
+## 2027.3.6 — réception des niveaux sous Windows
+
+- Correction de la lecture de l’adresse MAC de la carte correspondant exactement à l’interface Dante choisie sous Windows. L’absence de cette information empêchait la demande de vu-mètres détaillés d’être envoyée.
+- Vérification réelle par l’utilisateur sur une Yamaha QL1 : niveaux détaillés reçus sur UDP 8752 et valeurs en dBFS visibles. Cette validation ne couvre pas tous les modèles du réseau.
+- Les appareils peuvent fournir des niveaux détaillés, la seule présence de signal, ou aucune donnée de niveau. Les patchs et réglages audio ne sont pas modifiés par cette correction.
+
+The existing Windows 2027.3.6 installer and its ten published assets are unchanged. French and English Windows release notes remain available as separate downloads.
+
+Source : https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.6
+
 ## v2027.3.6 · 2026-11-30 · unspecified · en
 
 ## 2027.3.6 — Windows meter reception
