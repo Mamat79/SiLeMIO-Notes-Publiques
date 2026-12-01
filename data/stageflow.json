@@ -4,6 +4,17 @@
     "tag": "v2027.1.29",
     "source": "https://github.com/Mamat79/StageFlow/releases/tag/v2027.1.29",
     "publishedAt": "2026-11-29T22:43:54Z",
+    "observedAt": "2026-12-01T11:53:59.103Z",
+    "locale": "original",
+    "platform": "unspecified",
+    "text": "# StageFlow 2027.1.29 — Windows\n\n## Français\n\n- Renforcement du verrouillage des projets StageFlow lors d’écritures simultanées.\n- En session LIVE, les transferts de fichiers respectent des limites par projet, session et logiciel. StageFlow conserve aussi une réserve d’espace libre sur le poste qui héberge la session. Un transfert qui dépasse une limite est refusé sans modifier le projet.\n- La commande **Optimiser les patchs…** et la restauration du patch d’origine d’un seul groupe restent disponibles.\n\n## English\n\n- Strengthened StageFlow project locking during concurrent writes.\n- During a LIVE session, file transfers respect per-project, per-session and per-application limits. StageFlow also keeps storage space in reserve on the host computer. If a transfer exceeds a limit, StageFlow rejects it without changing the project.\n- **Optimize patches…** and the option to restore a single band’s original patch remain available.\n\n## macOS (Intel et Apple Silicon)\n\n- L’optimisation des patchs et la restauration du patch d’origine d’un seul groupe sont disponibles sur Mac. Les transferts LIVE respectent les limites d’espace par projet et par session.\n- Patch optimization and single-band patch restoration are available on Mac. LIVE transfers respect per-project and per-session storage limits.\n- [Notes macOS en français et en anglais / macOS release notes in French and English](https://github.com/Mamat79/StageFlow/releases/download/v2027.1.29/RELEASE_NOTES_2027.1.29_MACOS.md)",
+    "contentSha256": "cbe913fb4fdaa47179175ab1a679894cd0e03f7bacf866bcfa61fbd71319a5d8"
+  },
+  {
+    "releaseId": "462723724",
+    "tag": "v2027.1.29",
+    "source": "https://github.com/Mamat79/StageFlow/releases/tag/v2027.1.29",
+    "publishedAt": "2026-11-29T22:43:54Z",
     "observedAt": "2026-11-29T22:44:55.617Z",
     "locale": "original",
     "platform": "unspecified",
