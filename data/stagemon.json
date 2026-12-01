@@ -4,6 +4,17 @@
     "tag": "v2027.1.9",
     "source": "https://github.com/Mamat79/StageMon/releases/tag/v2027.1.9",
     "publishedAt": "2026-11-29T23:50:59Z",
+    "observedAt": "2026-12-01T10:07:37.494Z",
+    "locale": "original",
+    "platform": "unspecified",
+    "text": "# StageMon 2027.1.9 — Windows\n\nCette version renforce la validation des projets et des données StageFlow mises\nen cache, ainsi que les contrôles d’accès à OSC et à la télécommande locale.\nEn mode OSC réseau, configurez explicitement l’adresse IPv4 du contrôleur.\nLe mode OSC historique écoute uniquement sur la boucle locale.\n\nStageMon offre 30 jours d’essai complet. Passé ce délai, une licence est requise\nau prochain démarrage. Une session ouverte peut se poursuivre jusqu’à sa\nfermeture. La licence permanente coûte 49 € TTC. L’activation initiale nécessite\nInternet. Les licences valides et les projets existants restent utilisables.\n\nCette livraison concerne Windows.\n\n\n### macOS — FR\n\nCette version renforce le contrôle des projets et des données StageFlow mises\nen cache, ainsi que l'accès à la télécommande locale. Le protocole de connexion StageFlow LIVE reste celui de la version publique.\n\nStageMon offre 30 jours d'essai complet. Une licence est requise au prochain\ndémarrage après l'essai. Une session ouverte peut se poursuivre jusqu'à sa\nfermeture. La licence permanente coûte 49 € TTC. La première activation demande\nInternet. Les projets et les licences valides sont conservés.\n\nmacOS 14 ou ultérieur est requis. Les guides communs sont en édition 2027.7.\n\n### macOS — EN\n\nThis release strengthens checks on projects, cached StageFlow data and local\nremote access. StageFlow LIVE uses the existing public connection protocol.\n\nStageMon includes a 30-day full trial. A licence is required the next time you\nstart StageMon after the trial. A session already open can continue until it is\nclosed. The perpetual licence costs €49 including VAT. Initial activation\nrequires an internet connection. Existing projects and valid licences are kept.\n\nmacOS 14 or later is required. The shared guides are edition 2027.7.",
+    "contentSha256": "2d51c1063653bb975ddfb9d33070249ce5f4a1872484c5a2848b5077600a9bec"
+  },
+  {
+    "releaseId": "462759554",
+    "tag": "v2027.1.9",
+    "source": "https://github.com/Mamat79/StageMon/releases/tag/v2027.1.9",
+    "publishedAt": "2026-11-29T23:50:59Z",
     "observedAt": "2026-12-01T10:06:09.422Z",
     "locale": "en",
     "platform": "macos",

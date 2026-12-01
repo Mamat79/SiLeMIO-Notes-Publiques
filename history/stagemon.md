@@ -1,5 +1,48 @@
 # StageMon — Notes de version / Release notes
 
+## v2027.1.9 · 2026-11-29 · unspecified · original
+
+# StageMon 2027.1.9 — Windows
+
+Cette version renforce la validation des projets et des données StageFlow mises
+en cache, ainsi que les contrôles d’accès à OSC et à la télécommande locale.
+En mode OSC réseau, configurez explicitement l’adresse IPv4 du contrôleur.
+Le mode OSC historique écoute uniquement sur la boucle locale.
+
+StageMon offre 30 jours d’essai complet. Passé ce délai, une licence est requise
+au prochain démarrage. Une session ouverte peut se poursuivre jusqu’à sa
+fermeture. La licence permanente coûte 49 € TTC. L’activation initiale nécessite
+Internet. Les licences valides et les projets existants restent utilisables.
+
+Cette livraison concerne Windows.
+
+
+### macOS — FR
+
+Cette version renforce le contrôle des projets et des données StageFlow mises
+en cache, ainsi que l'accès à la télécommande locale. Le protocole de connexion StageFlow LIVE reste celui de la version publique.
+
+StageMon offre 30 jours d'essai complet. Une licence est requise au prochain
+démarrage après l'essai. Une session ouverte peut se poursuivre jusqu'à sa
+fermeture. La licence permanente coûte 49 € TTC. La première activation demande
+Internet. Les projets et les licences valides sont conservés.
+
+macOS 14 ou ultérieur est requis. Les guides communs sont en édition 2027.7.
+
+### macOS — EN
+
+This release strengthens checks on projects, cached StageFlow data and local
+remote access. StageFlow LIVE uses the existing public connection protocol.
+
+StageMon includes a 30-day full trial. A licence is required the next time you
+start StageMon after the trial. A session already open can continue until it is
+closed. The perpetual licence costs €49 including VAT. Initial activation
+requires an internet connection. Existing projects and valid licences are kept.
+
+macOS 14 or later is required. The shared guides are edition 2027.7.
+
+Source : https://github.com/Mamat79/StageMon/releases/tag/v2027.1.9
+
 ## v2027.1.9 · 2026-11-29 · macos · en
 
 # StageMon 2027.1.9 — macOS
