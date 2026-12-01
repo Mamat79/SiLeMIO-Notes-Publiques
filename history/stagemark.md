@@ -2,6 +2,36 @@
 
 ## v2027.1.18 · 2026-11-29 · unspecified · original
 
+# StageMark 2027.1.18 · Windows et macOS / Windows and macOS
+
+## Windows · Français
+
+- StageMark vérifie la taille et la complexité des projets et des images de référence avant de les charger. L’enregistrement des projets natifs vérifie aussi que le dossier cible reste celui qui a été ouvert.
+- Les commandes OSC sont reçues depuis le même ordinateur. Configurez la télécommande locale sur `127.0.0.1`.
+- Les connexions du compagnon AR sont limitées et libérées si elles deviennent inactives. Les fonctions de StageFlow LIVE, les plans par groupe et les réglages Rider restent disponibles.
+
+## Windows · English
+
+- StageMark checks the size and complexity of projects and reference images before loading them. Saving a native project also checks that the destination is still the directory originally opened.
+- OSC commands are accepted from the same computer. Set your local controller to `127.0.0.1`.
+- AR companion connections are limited and released when inactive. StageFlow LIVE, group plans and rider controls remain available.
+
+## macOS · Français
+
+- StageMark pour macOS passe à la version 2027.1.18, au même numéro que l’édition Windows. Les projets StageFlow locaux et LIVE conservent les plans par groupe et l’affichage du Rider sur leur canevas.
+- L’ouverture de projets et l’import d’images de référence vérifient leur taille et leur complexité. L’enregistrement d’un projet natif vérifie l’identité du dossier de destination.
+- Les commandes OSC sont reçues depuis le même Mac. Configurez la télécommande locale sur `127.0.0.1`. Les connexions AR sont limitées et libérées si elles deviennent inactives. Le compagnon Android actuellement distribué reste compatible.
+
+## macOS · English
+
+- StageMark for macOS moves to 2027.1.18, matching the Windows release number. Local and LIVE StageFlow projects retain their group plans and rider display on the group canvas.
+- StageMark checks project and reference image size and complexity before opening them. Saving a native project also verifies the destination directory’s identity.
+- OSC commands are accepted from the same Mac. Set your local controller to `127.0.0.1`. AR connections are limited and released when inactive. The currently distributed Android companion remains compatible.
+
+Source : https://github.com/Mamat79/StageMark/releases/tag/v2027.1.18
+
+## v2027.1.18 · 2026-11-29 · unspecified · original
+
 # StageMark 2027.1.18 · Windows
 
 ## Français

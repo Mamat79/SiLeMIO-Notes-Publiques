@@ -4,6 +4,17 @@
     "tag": "v2027.1.18",
     "source": "https://github.com/Mamat79/StageMark/releases/tag/v2027.1.18",
     "publishedAt": "2026-11-29T22:45:42Z",
+    "observedAt": "2026-12-01T09:41:36.211Z",
+    "locale": "original",
+    "platform": "unspecified",
+    "text": "# StageMark 2027.1.18 · Windows et macOS / Windows and macOS\n\n## Windows · Français\n\n- StageMark vérifie la taille et la complexité des projets et des images de référence avant de les charger. L’enregistrement des projets natifs vérifie aussi que le dossier cible reste celui qui a été ouvert.\n- Les commandes OSC sont reçues depuis le même ordinateur. Configurez la télécommande locale sur `127.0.0.1`.\n- Les connexions du compagnon AR sont limitées et libérées si elles deviennent inactives. Les fonctions de StageFlow LIVE, les plans par groupe et les réglages Rider restent disponibles.\n\n## Windows · English\n\n- StageMark checks the size and complexity of projects and reference images before loading them. Saving a native project also checks that the destination is still the directory originally opened.\n- OSC commands are accepted from the same computer. Set your local controller to `127.0.0.1`.\n- AR companion connections are limited and released when inactive. StageFlow LIVE, group plans and rider controls remain available.\n\n## macOS · Français\n\n- StageMark pour macOS passe à la version 2027.1.18, au même numéro que l’édition Windows. Les projets StageFlow locaux et LIVE conservent les plans par groupe et l’affichage du Rider sur leur canevas.\n- L’ouverture de projets et l’import d’images de référence vérifient leur taille et leur complexité. L’enregistrement d’un projet natif vérifie l’identité du dossier de destination.\n- Les commandes OSC sont reçues depuis le même Mac. Configurez la télécommande locale sur `127.0.0.1`. Les connexions AR sont limitées et libérées si elles deviennent inactives. Le compagnon Android actuellement distribué reste compatible.\n\n## macOS · English\n\n- StageMark for macOS moves to 2027.1.18, matching the Windows release number. Local and LIVE StageFlow projects retain their group plans and rider display on the group canvas.\n- StageMark checks project and reference image size and complexity before opening them. Saving a native project also verifies the destination directory’s identity.\n- OSC commands are accepted from the same Mac. Set your local controller to `127.0.0.1`. AR connections are limited and released when inactive. The currently distributed Android companion remains compatible.",
+    "contentSha256": "83d64e604d1c5b5ce2cab823be52a480706815390a9e7efebec83fc1943d6bb3"
+  },
+  {
+    "releaseId": "462724720",
+    "tag": "v2027.1.18",
+    "source": "https://github.com/Mamat79/StageMark/releases/tag/v2027.1.18",
+    "publishedAt": "2026-11-29T22:45:42Z",
     "observedAt": "2026-11-29T22:46:10.961Z",
     "locale": "original",
     "platform": "unspecified",
