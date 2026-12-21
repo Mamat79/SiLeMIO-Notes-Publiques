@@ -1,5 +1,38 @@
 [
   {
+    "releaseId": "491124609",
+    "tag": "v2027.3.7",
+    "source": "https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.7",
+    "publishedAt": "2026-12-21T11:46:58Z",
+    "observedAt": "2026-12-21T11:50:17.625Z",
+    "locale": "en",
+    "platform": "unspecified",
+    "text": "# 2027.3.7 — Dante session and device selection\n\n- The session button at the top of the window shows the connection status. Click **Offline** to choose your Dante network adapter or try simulation.\n- Expand the device count and select devices individually or in bulk for routing, saving the session and synchronization. Monitoring still covers all devices. You can still plan connections for project devices that are missing from the network.\n- Review assignments before synchronizing. **Network → Project** retrieves selected values. **Project → Network** sends supported settings after confirmation. Discovery alone does not change any routes.\n- Closing the network window keeps the session active. Choose **Go offline** to end it.\n\nRequires macOS 15 or later on Mac. Unsigned Windows installer. Mac applications have no Developer ID signature or Apple notarization.",
+    "contentSha256": "2f7f7db2491469f7bb1c18b3c27869b3822736a1ef0c27cdc7683ee2eab0245a"
+  },
+  {
+    "releaseId": "491124609",
+    "tag": "v2027.3.7",
+    "source": "https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.7",
+    "publishedAt": "2026-12-21T11:46:58Z",
+    "observedAt": "2026-12-21T11:50:17.625Z",
+    "locale": "fr",
+    "platform": "unspecified",
+    "text": "# 2027.3.7 — session Dante et choix des appareils\n\n- Le bouton de session en haut de la fenêtre indique l’état de la connexion. Cliquez sur **Hors ligne** pour choisir la carte réseau Dante ou essayer la simulation.\n- Dépliez le compteur d’appareils et sélectionnez les machines individuellement ou en bloc pour la grille, la sauvegarde de la session et la synchronisation. La supervision reste complète. Les machines du projet absentes du réseau restent disponibles pour préparer leurs connexions.\n- Vérifiez les correspondances avant toute synchronisation. **Réseau → Projet** récupère les valeurs choisies. **Projet → Réseau** envoie les réglages pris en charge après confirmation. La détection seule ne modifie aucun patch.\n- Fermer la fenêtre réseau conserve la session. Choisissez **Revenir hors ligne** pour la terminer.\n\nmacOS 15 ou ultérieur. Installateur Windows non signé. Les applications Mac ne disposent ni de signature Developer ID ni de notarisation Apple.",
+    "contentSha256": "d62f8f1cab3fc2fdb3122f12a080b05787d1d5307c03abde55cf3cf39daddb4a"
+  },
+  {
+    "releaseId": "491124609",
+    "tag": "v2027.3.7",
+    "source": "https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.7",
+    "publishedAt": "2026-12-21T11:46:58Z",
+    "observedAt": "2026-12-21T11:50:17.625Z",
+    "locale": "original",
+    "platform": "unspecified",
+    "text": "# 2027.3.7 — session Dante et choix des appareils\n\n- Le bouton de session en haut de la fenêtre indique l’état de la connexion. Cliquez sur **Hors ligne** pour choisir la carte réseau Dante ou essayer la simulation.\n- Dépliez le compteur d’appareils et sélectionnez les machines individuellement ou en bloc pour la grille, la sauvegarde de la session et la synchronisation. La supervision reste complète. Les machines du projet absentes du réseau restent disponibles pour préparer leurs connexions.\n- Vérifiez les correspondances avant toute synchronisation. **Réseau → Projet** récupère les valeurs choisies. **Projet → Réseau** envoie les réglages pris en charge après confirmation. La détection seule ne modifie aucun patch.\n- Fermer la fenêtre réseau conserve la session. Choisissez **Revenir hors ligne** pour la terminer.\n\nmacOS 15 ou ultérieur. Installateur Windows non signé. Les applications Mac ne disposent ni de signature Developer ID ni de notarisation Apple.\n\n# 2027.3.7 — Dante session and device selection\n\n- The session button at the top of the window shows the connection status. Click **Offline** to choose your Dante network adapter or try simulation.\n- Expand the device count and select devices individually or in bulk for routing, saving the session and synchronization. Monitoring still covers all devices. You can still plan connections for project devices that are missing from the network.\n- Review assignments before synchronizing. **Network → Project** retrieves selected values. **Project → Network** sends supported settings after confirmation. Discovery alone does not change any routes.\n- Closing the network window keeps the session active. Choose **Go offline** to end it.\n\nRequires macOS 15 or later on Mac. Unsigned Windows installer. Mac applications have no Developer ID signature or Apple notarization.\n\nmacOS 15+. Démarrage natif Apple Silicon depuis le DMG. Contrôles statiques pour Intel. Aucun essai sur réseau Dante physique. / Native Apple Silicon launch from the DMG. Static Intel checks. No physical Dante network test.",
+    "contentSha256": "731c8b2d109f971bda7f4c83a99c2493b2f572972860ce44c8442efcc2798de2"
+  },
+  {
     "releaseId": "463596934",
     "tag": "v2027.3.6",
     "source": "https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.6",

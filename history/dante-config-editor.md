@@ -1,5 +1,55 @@
 # Dante Config Editor — Notes de version / Release notes
 
+## v2027.3.7 · 2026-12-21 · unspecified · en
+
+# 2027.3.7 — Dante session and device selection
+
+- The session button at the top of the window shows the connection status. Click **Offline** to choose your Dante network adapter or try simulation.
+- Expand the device count and select devices individually or in bulk for routing, saving the session and synchronization. Monitoring still covers all devices. You can still plan connections for project devices that are missing from the network.
+- Review assignments before synchronizing. **Network → Project** retrieves selected values. **Project → Network** sends supported settings after confirmation. Discovery alone does not change any routes.
+- Closing the network window keeps the session active. Choose **Go offline** to end it.
+
+Requires macOS 15 or later on Mac. Unsigned Windows installer. Mac applications have no Developer ID signature or Apple notarization.
+
+Source : https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.7
+
+## v2027.3.7 · 2026-12-21 · unspecified · fr
+
+# 2027.3.7 — session Dante et choix des appareils
+
+- Le bouton de session en haut de la fenêtre indique l’état de la connexion. Cliquez sur **Hors ligne** pour choisir la carte réseau Dante ou essayer la simulation.
+- Dépliez le compteur d’appareils et sélectionnez les machines individuellement ou en bloc pour la grille, la sauvegarde de la session et la synchronisation. La supervision reste complète. Les machines du projet absentes du réseau restent disponibles pour préparer leurs connexions.
+- Vérifiez les correspondances avant toute synchronisation. **Réseau → Projet** récupère les valeurs choisies. **Projet → Réseau** envoie les réglages pris en charge après confirmation. La détection seule ne modifie aucun patch.
+- Fermer la fenêtre réseau conserve la session. Choisissez **Revenir hors ligne** pour la terminer.
+
+macOS 15 ou ultérieur. Installateur Windows non signé. Les applications Mac ne disposent ni de signature Developer ID ni de notarisation Apple.
+
+Source : https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.7
+
+## v2027.3.7 · 2026-12-21 · unspecified · original
+
+# 2027.3.7 — session Dante et choix des appareils
+
+- Le bouton de session en haut de la fenêtre indique l’état de la connexion. Cliquez sur **Hors ligne** pour choisir la carte réseau Dante ou essayer la simulation.
+- Dépliez le compteur d’appareils et sélectionnez les machines individuellement ou en bloc pour la grille, la sauvegarde de la session et la synchronisation. La supervision reste complète. Les machines du projet absentes du réseau restent disponibles pour préparer leurs connexions.
+- Vérifiez les correspondances avant toute synchronisation. **Réseau → Projet** récupère les valeurs choisies. **Projet → Réseau** envoie les réglages pris en charge après confirmation. La détection seule ne modifie aucun patch.
+- Fermer la fenêtre réseau conserve la session. Choisissez **Revenir hors ligne** pour la terminer.
+
+macOS 15 ou ultérieur. Installateur Windows non signé. Les applications Mac ne disposent ni de signature Developer ID ni de notarisation Apple.
+
+# 2027.3.7 — Dante session and device selection
+
+- The session button at the top of the window shows the connection status. Click **Offline** to choose your Dante network adapter or try simulation.
+- Expand the device count and select devices individually or in bulk for routing, saving the session and synchronization. Monitoring still covers all devices. You can still plan connections for project devices that are missing from the network.
+- Review assignments before synchronizing. **Network → Project** retrieves selected values. **Project → Network** sends supported settings after confirmation. Discovery alone does not change any routes.
+- Closing the network window keeps the session active. Choose **Go offline** to end it.
+
+Requires macOS 15 or later on Mac. Unsigned Windows installer. Mac applications have no Developer ID signature or Apple notarization.
+
+macOS 15+. Démarrage natif Apple Silicon depuis le DMG. Contrôles statiques pour Intel. Aucun essai sur réseau Dante physique. / Native Apple Silicon launch from the DMG. Static Intel checks. No physical Dante network test.
+
+Source : https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.7
+
 ## v2027.3.6 · 2026-11-30 · unspecified · original
 
 ## macOS 2027.3.6 — Apple Silicon et Intel
