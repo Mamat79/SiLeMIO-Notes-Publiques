@@ -1,5 +1,75 @@
 # StageDesk — Notes de version / Release notes
 
+## v2027.1.48 · 2026-12-25 · unspecified · original
+
+# StageDesk 2027.1.48
+
+## Français
+
+- **Relâchement CL/QL vers TF, WING et X32/M32.** Sur les profils CL3 et QL5 qualifiés, confirmez que la source fonctionne à 48 kHz pour proposer les durées attestées. L’aperçu indique le cran cible et le rapport consigne l’accord. Les valeurs sans correspondance qualifiée restent à reprendre manuellement.
+- **Deux scènes depuis un même projet commun.** Le témoin QL5 a créé Balance et Concert sur TF5 et TF3, avec la voie source 7 affectée aux voies 9 et 10 respectivement. Les durées de 187 et 197 ms ont été relues dans les copies et le PDF indique les deux correspondances.
+- **Rapport PDF.** Les écarts de fréquence sont ordonnés du plus grand au plus petit dans chaque tranche de pourcentage, y compris pour les coupe-bas dont les deux fréquences sont connues et le motif ne contient pas de pourcentage.
+- **Limites.** Les nouvelles copies ont été relues sur fichier. Le rappel constructeur et l’essai sur console restent à faire pour ces nouveaux trajets. La notice bilingue accessible depuis le menu d’aide détaille les profils et les limites.
+
+## English
+
+- **CL/QL release to TF, WING and X32/M32.** With qualified CL3 and QL5 profiles, confirm that the source runs at 48 kHz to use verified durations. The preview shows the destination step and the report records approval. Settings without a verified mapping still require manual review.
+- **Two scenes from one common project.** The QL5 test created Balance and Concert on TF5 and TF3, mapping source input 7 to destination inputs 9 and 10 respectively. The 187 and 197 ms values were read back from the output files and both mappings are shown in the PDF.
+- **PDF report.** Frequency differences are ordered from largest to smallest within each percentage band, including high-pass filters where both frequencies are known and the reason has no percentage.
+- **Limits.** The new outputs were verified by file readback. Manufacturer editor recall and physical-console checks are still pending for these new routes. The bilingual guide in the Help menu describes supported profiles and limits.
+
+**Disponibilité / Availability**
+
+Windows x64 2027.1.48. macOS reste disponible / is still available at [2027.1.30](https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.30).
+
+Source : https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.48
+
+## v2027.1.47 · 2026-12-25 · unspecified · original
+
+# StageDesk 2027.1.47
+
+## Français
+
+- Corrige une erreur d’export vers Yamaha TF lorsque le seuil de compresseur de la source est inconnu et que le seuil de la destination est conservé. Le rapport indique que le seuil source est inconnu et cite la relecture du seuil conservé. Le bloc natif non sélectionné reste intact.
+- La notice bilingue de la .46 reste accessible depuis le menu d’aide. La conversion dépend des formats, modèles et réglages choisis. Le contrôle final sur la console du lieu reste nécessaire.
+
+## English
+
+- Fixes a Yamaha TF export error when the source compressor threshold is unknown and the destination threshold is retained. The report lists the source threshold as unknown and cites readback of the retained threshold. The untouched native block is preserved.
+- The .46 bilingual guide is still available from the Help menu. Conversion depends on the selected formats, console models and settings. Verify the result on the venue console before use.
+
+
+**Disponibilité / Availability**
+
+Windows x64 2027.1.47. macOS reste disponible / is still available at [2027.1.30](https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.30).
+
+Source : https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.47
+
+## v2027.1.46 · 2026-12-25 · unspecified · original
+
+# StageDesk 2027.1.46
+
+## Français
+
+- **Aide à la conversion.** Le menu d’aide ouvre une notice bilingue consacrée au projet commun, aux scènes, aux correspondances et aux valeurs proposées avant export. La notice distingue la relecture du fichier, le rappel dans un éditeur et l’essai sur console.
+- **Depuis la précédente version publique.** Le mode complet peut préparer plusieurs scènes et plusieurs destinations avec une même source sur les trajets pris en charge. La création ou la mise à jour des scènes se confirme dans l’aperçu. Le rapport PDF indique les correspondances, adaptations et omissions par scène.
+- **Exemples vérifiés.** Le coupe-bas WING à 134 Hz est repris à 132 Hz sur QL5 après accord et rappel hors ligne. Sur les copies WING → X32/M32 relues dans StageDesk, un départ à −7,6 dB peut être repris à −7,5 dB après accord. Le rappel éditeur de ces nouveaux crans X32/M32 reste à faire.
+- **Couverture.** La conversion complète dépend des deux formats, des modèles et des réglages choisis. Les quatre rappels du lot TF5 → dLive/Avantis et la relecture des nouvelles sessions DiGiCo SD11/Quantum 2 dans leurs éditeurs restent ouverts. Vérifiez le patch, les protections et les réglages nécessaires avant diffusion.
+
+## English
+
+- **Conversion help.** The Help menu opens a bilingual guide to the common project, scenes, mappings and proposed values before export. The guide distinguishes file readback, editor recall and physical-console verification.
+- **Since the previous public release.** Full mode can prepare several scenes and destinations from one source on supported routes. Review and approve scene creation or updates in the preview. The PDF reports mappings, adaptations and omissions by scene.
+- **Verified examples.** A WING high-pass filter at 134 Hz is transferred to QL5 at 132 Hz after approval, with offline editor recall verified. In WING → X32/M32 files read back by StageDesk, a send at −7.6 dB can use −7.5 dB after approval. Recall of the new X32/M32 steps in the editor is pending.
+- **Coverage.** Full conversion depends on both formats, the console models and the selected fields. The four TF5 → dLive/Avantis recalls and editor readback of new DiGiCo SD11/Quantum 2 sessions are pending. Check patching, recall protections and relevant settings before a show.
+
+
+**Disponibilité / Availability**
+
+Windows x64 2027.1.46. macOS reste disponible / is still available at [2027.1.30](https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.30).
+
+Source : https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.46
+
 ## v2027.1.30 · 2026-11-29 · unspecified · original
 
 # StageDesk 2027.1.30 · Maintenance de sécurité
