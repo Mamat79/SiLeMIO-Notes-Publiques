@@ -1,5 +1,23 @@
 # StageDesk — Notes de version / Release notes
 
+## v2027.1.60 · 2026-12-26 · unspecified · original
+
+# StageDesk 2027.1.60
+
+## Français
+
+- **Départs Avantis entre Bridge-3 et Bridge-5.** L’aperçu et le rapport affichent les codes de prélèvement disponibles. Sur le témoin StAux1 Bridge-5, la prise L 4 / R 4 est identifiée comme Post PEQ. Pour les sources Bridge-3, le projet commun conserve l’état Pre ou Post.
+- **PDF de conversion.** Pour un changement de prélèvement Avantis approuvé, le PDF indique séparément la source, la valeur de destination avant conversion et le résultat. Les rapports FR et EN ont été relus sur quatre copies Aux stéréo et Matrix mono. Les règles d’écriture restent les mêmes.
+- Les contrôles de cette version portent sur les fichiers et les rapports. Le rappel dans Director des sorties de ce lot et les essais sur console physique restent à faire.
+
+## English
+
+- **Avantis sends between Bridge-3 and Bridge-5.** The preview and report show the native tap codes when available. On the Bridge-5 StAux1 witness, L 4 / R 4 is identified as Post PEQ. For Bridge-3 sources, the common console project retains the Pre or Post state.
+- **Conversion PDFs.** For an approved Avantis tap change, the PDF identifies the source, previous destination value and result separately. French and English reports were checked against four stereo Aux and mono Matrix copies. The native write rules are unchanged.
+- Checks for this version cover the exported files and reports. Director recall of these copies and physical-console checks remain pending.
+
+Source : https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.60
+
 ## v2027.1.59 · 2026-12-26 · unspecified · original
 
 # StageDesk 2027.1.59
