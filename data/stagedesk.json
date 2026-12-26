@@ -1,5 +1,16 @@
 [
   {
+    "releaseId": "498173110",
+    "tag": "v2027.1.59",
+    "source": "https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.59",
+    "publishedAt": "2026-12-26T07:54:48Z",
+    "observedAt": "2026-12-26T07:58:05.768Z",
+    "locale": "original",
+    "platform": "unspecified",
+    "text": "# StageDesk 2027.1.59\n\n## Français\n\n- **Égaliseur Yamaha DM5 Compact vers CL3 et QL5.** Le plateau aigu à 6 300 Hz est transférable à sa fréquence exacte. Pour une source à 6 500 Hz, l’aperçu propose le cran vérifié de 6 300 Hz et demande votre accord. Les deux éditeurs Yamaha hors ligne ont confirmé le plateau à 6 300 Hz et −2 dB après rappel, avec le patch de destination conservé sur les copies testées.\n- **Transfert partiel lisible.** Si aucun cran vérifié ne se trouve à 10 % ou moins et si la destination a déjà la même forme de plateau, vous pouvez approuver le gain seul. Le rapport distingue le gain transféré et la fréquence conservée à destination. Le cas 8 000 Hz vers un plateau à 10 000 Hz a été relu sur les fichiers exportés.\n- Les essais sur consoles physiques restent à faire pour ces trajets.\n\n## English\n\n- **Yamaha DM5 Compact to CL3 and QL5 EQ.** A 6,300 Hz high shelf can be transferred at its exact frequency. For a 6,500 Hz source, the preview offers the verified 6,300 Hz step and asks for your approval. Both Yamaha offline editors confirmed the 6,300 Hz shelf at −2 dB after recall, with destination patching retained in the tested copies.\n- **Partial transfers shown in the report.** With no verified step within 10% and the same shelf shape already present on the destination, you can approve a gain-only transfer. The report shows the transferred gain and the retained destination frequency. The 8,000 Hz source and 10,000 Hz destination example was verified by reading the exported files.\n- Physical-console testing remains open for these routes.",
+    "contentSha256": "1a235a47ae4c77e8b10a7569329d6932ddbaa4c0cc89389111c7565eaa9334f1"
+  },
+  {
     "releaseId": "498135261",
     "tag": "v2027.1.58",
     "source": "https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.58",

@@ -1,5 +1,23 @@
 # StageDesk — Notes de version / Release notes
 
+## v2027.1.59 · 2026-12-26 · unspecified · original
+
+# StageDesk 2027.1.59
+
+## Français
+
+- **Égaliseur Yamaha DM5 Compact vers CL3 et QL5.** Le plateau aigu à 6 300 Hz est transférable à sa fréquence exacte. Pour une source à 6 500 Hz, l’aperçu propose le cran vérifié de 6 300 Hz et demande votre accord. Les deux éditeurs Yamaha hors ligne ont confirmé le plateau à 6 300 Hz et −2 dB après rappel, avec le patch de destination conservé sur les copies testées.
+- **Transfert partiel lisible.** Si aucun cran vérifié ne se trouve à 10 % ou moins et si la destination a déjà la même forme de plateau, vous pouvez approuver le gain seul. Le rapport distingue le gain transféré et la fréquence conservée à destination. Le cas 8 000 Hz vers un plateau à 10 000 Hz a été relu sur les fichiers exportés.
+- Les essais sur consoles physiques restent à faire pour ces trajets.
+
+## English
+
+- **Yamaha DM5 Compact to CL3 and QL5 EQ.** A 6,300 Hz high shelf can be transferred at its exact frequency. For a 6,500 Hz source, the preview offers the verified 6,300 Hz step and asks for your approval. Both Yamaha offline editors confirmed the 6,300 Hz shelf at −2 dB after recall, with destination patching retained in the tested copies.
+- **Partial transfers shown in the report.** With no verified step within 10% and the same shelf shape already present on the destination, you can approve a gain-only transfer. The report shows the transferred gain and the retained destination frequency. The 8,000 Hz source and 10,000 Hz destination example was verified by reading the exported files.
+- Physical-console testing remains open for these routes.
+
+Source : https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.59
+
 ## v2027.1.58 · 2026-12-26 · unspecified · original
 
 # StageDesk 2027.1.58
