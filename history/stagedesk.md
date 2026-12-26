@@ -1,5 +1,25 @@
 # StageDesk — Notes de version / Release notes
 
+## v2027.1.57 · 2026-12-26 · unspecified · original
+
+# StageDesk 2027.1.57
+
+## Français
+
+- **Gate Yamaha TF vers DM3.** Sur les gates standard des entrées mono reconnues, StageDesk propose l’attaque et le maintien de la source dans l’aperçu. La fermeture et le Key In restent ceux du projet de destination. DM3 Editor hors ligne a rappelé deux scènes TF5 sur DM3 Standard avec des durées distinctes et un patch IN 9 conservé.
+- **EQ Yamaha.** Lors d’un transfert partiel, le PDF distingue les adaptations appliquées des valeurs de fréquence et de Q conservées dans la console du lieu.
+- **Key In CL/QL vers dLive et Avantis.** Le rapport indique la correspondance du canal de déclenchement si elle existe, ou le réglage à reprendre dans Director, avec les détails du filtre Yamaha reconnu. Le Key In de destination est conservé.
+- **Vérifications.** Un projet commun QL5 de recette a fourni deux scènes vers dLive S7000 et Avantis, avec relecture des PDF. Un show X32 issu d’un projet commun Lawo de recette a été relu sur fichier avec deux cues et ses deux scènes. Le rappel de ces copies dans Director et X32-Edit, ainsi que les essais sur console physique, restent à faire.
+
+## English
+
+- **Yamaha TF gate to DM3.** For recognized standard gates on mono inputs, StageDesk proposes the source attack and hold times in the preview. Gate decay and Key In are retained from the destination project. Offline DM3 Editor recalled two TF5 scenes on DM3 Standard with distinct times and the IN 9 patch preserved.
+- **Yamaha EQ.** When only part of a band can be transferred, the PDF distinguishes the adaptations that were applied from the frequency and Q kept on the venue console.
+- **CL/QL Key In to dLive and Avantis.** The report shows the trigger input mapping when available or identifies the setting to recreate in Director, including details of the recognized Yamaha filter. The destination Key In is retained.
+- **Verification.** One QL5 test exchange project supplied two scenes each for dLive S7000 and Avantis, and both PDFs were checked. An X32 show from a Lawo test exchange project was read back from disk with its two cues and scenes. Recall of these copies in Director and X32-Edit, and physical-console checks, remain pending.
+
+Source : https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.57
+
 ## v2027.1.56 · 2026-12-26 · unspecified · original
 
 # StageDesk 2027.1.56
