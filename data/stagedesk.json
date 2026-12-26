@@ -1,5 +1,16 @@
 [
   {
+    "releaseId": "498050380",
+    "tag": "v2027.1.56",
+    "source": "https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.56",
+    "publishedAt": "2026-12-26T04:47:28Z",
+    "observedAt": "2026-12-26T04:51:46.040Z",
+    "locale": "original",
+    "platform": "unspecified",
+    "text": "# StageDesk 2027.1.56\n\n## Français\n\n- **Lots Yamaha TF.** Une révision des correspondances communes met à jour les Aux stéréo et matrices hérités. Les choix et exclusions propres à chaque scène restent en place. Le TF5 a été vérifié sur deux scènes modifiées et sur un lot réunissant mise à jour et création.\n- **Protection Yamaha TF.** Lorsqu’une scène est créée à partir d’un modèle protégé, l’aperçu et le PDF indiquent que la nouvelle scène est modifiable et que le modèle reste protégé. StageDesk relit les deux états dans la copie.\n- **Groupes Lawo.** Une révision commune conserve les exceptions par scène. Le trajet Lawo vers X32 a été vérifié sur deux fichiers séparés, avec approbation du nom adapté et relecture des affectations. Si les affectations d’une scène Lawo n’ont pas été lues, le rapport le signale et celles du projet du lieu restent en place.\n- **Rapports dLive et Avantis.** Le rapport Manual RMS distingue les codes recopiés dans un bloc natif et ceux qui restent sans équivalence lors d’un échange entre formats. Les rapports signalent également les réglages de dynamique des voies DM3 ou DM3 Standard laissées sans destination.\n- **Périmètre vérifié.** Les nouveaux contrôles portent sur l’interface StageDesk, les copies exportées et leurs rapports. Les rappels de ces nouvelles copies dans les éditeurs constructeurs et les essais sur console physique restent à faire.\n\n## English\n\n- **Yamaha TF batches.** Revising shared mappings updates inherited stereo Aux and Matrix choices. Scene-specific choices and skips are kept. TF5 was verified with two existing scenes and with a batch that updates one scene and creates another.\n- **Yamaha TF scene protection.** When a scene is created from a protected template, the preview and PDF show that the new scene is writable and the template remains protected. StageDesk reads back both states in the copy.\n- **Lawo groups.** Revising a shared group mapping keeps scene overrides. Lawo to X32 was verified with two separate files, including approval of an adapted name and readback of group assignments. When source assignments could not be read for a Lawo scene, the report flags them and the venue assignments are retained.\n- **dLive and Avantis reports.** Manual RMS reports distinguish codes copied in the native block from codes with no verified equivalent across formats. Reports also include dynamics settings from unmapped DM3 and DM3 Standard inputs.\n- **Verification scope.** The new checks cover the StageDesk workflow, exported files and their reports. Recall of these new copies in manufacturer editors and physical-console checks remain pending.",
+    "contentSha256": "395a992a9fc7877f50781579a5d1120e1d638057df77f776bd3a5d5c6f9c7acd"
+  },
+  {
     "releaseId": "498001833",
     "tag": "v2027.1.55",
     "source": "https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.55",
