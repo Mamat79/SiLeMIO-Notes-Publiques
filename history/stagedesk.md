@@ -1,5 +1,129 @@
 # StageDesk — Notes de version / Release notes
 
+## v2027.1.54 · 2026-12-26 · unspecified · original
+
+# StageDesk 2027.1.54
+
+## Français
+
+- **Faders d’entrée vers WING.** Quand un niveau fini est sous le premier cran fini vérifié, l’aperçu propose −89,5 dB pour les trajets Yamaha TF et DM5, Lawo mc², X32/M32 et VENUE pris en charge.
+- **Faders de sortie et DCA X32/M32 vers WING.** La même adaptation s’applique aux sorties compatibles et aux DCA associés. Le silence source reste à −∞.
+- **Aperçu et rapport.** L’export attend l’accord pour l’adaptation et rapporte le niveau d’origine, le niveau obtenu et le motif. Les niveaux de départ suivent leurs propres règles.
+- **Vérifications.** WING Edit 3.3.3 hors ligne a confirmé le cran fini au rappel et à la sauvegarde, notamment sur les auxiliaires, bus, matrices, Main et DCA. Un témoin TF5 converti a également été relu dans l’éditeur. Les autres trajets du lot ont été contrôlés sur fichier et par leurs rapports. Les essais sur console physique restent à faire.
+
+## English
+
+- **Input faders to WING.** When a finite level falls below the first verified finite step, the preview offers −89.5 dB on supported Yamaha TF and DM5, Lawo mc², X32/M32 and VENUE routes.
+- **X32/M32 output and DCA faders to WING.** The same adaptation applies to compatible mapped outputs and DCAs. Source silence remains at −∞.
+- **Preview and report.** Export requires approval of the adaptation and reports the source level, resulting level and reason. Send levels follow their own rules.
+- **Verification.** Offline WING Edit 3.3.3 confirmed the finite step on recall and save, including on auxiliaries, buses, matrices, Main and DCAs. A converted TF5 example was also checked in the editor. The other routes in this release were checked through generated files and reports. Physical-console checks remain pending.
+
+Source : https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.54
+
+## v2027.1.53 · 2026-12-26 · unspecified · original
+
+# StageDesk 2027.1.53
+
+## Français
+
+- **Affectation des scènes.** Lorsque les emplacements libres ne suffisent pas, l’aperçu propose des scènes enregistrées distinctes pour le surplus et les scènes sans destination. Les boutons appliquent les affectations affichées.
+- **Motif des omissions.** Le rapport précise lorsqu’une scène a été écartée à la demande de l’utilisateur car ses correspondances n’auraient transféré aucun réglage.
+- **Dynamique Yamaha TF vers dLive et Avantis.** Les seuils, durées et autres valeurs reconnues des voies sans destination figurent parmi les réglages non transférés, dans les PDF FR et EN. Le code de ratio inconnu 255 est conservé dans le rapport.
+- **Lecture de l’EQ.** Le PDF classe aussi les écarts de Q lorsqu’il s’agit d’un champ numérique distinct. Le classement mesure l’écart numérique de Q.
+- **Vérifications.** QL Editor a confirmé l’adaptation d’une bande EQ TF5 vers QL5 et rappelé Balance et Concert en profil QL1 depuis un projet commun dLive. Les contrôles des nouvelles mentions TF vers dLive et Avantis portent sur les fichiers et les rapports. Les rappels Director correspondants et les essais sur console physique restent à faire.
+
+## English
+
+- **Scene assignments.** When there are too few free slots, the preview suggests distinct saved scenes for excess creations and scenes without a destination. Each button applies the displayed assignments.
+- **Omission reasons.** The report identifies scenes omitted at the user's request when their mappings would transfer no settings.
+- **Yamaha TF dynamics to dLive and Avantis.** Known thresholds, timings and other values for unmapped channels appear as untransferred settings in the French and English PDFs. Unknown ratio code 255 remains visible in the report.
+- **EQ review.** The PDF also ranks Q differences when Q is reported as a separate numerical field. The ranking measures the numerical Q difference.
+- **Verification.** QL Editor confirmed a TF5 EQ-band adaptation on QL5 and recalled Balance and Concert in the QL1 model from a common dLive project. The updated TF-to-dLive and TF-to-Avantis reports were checked against generated files. The associated Director recalls and physical-console checks remain pending.
+
+Source : https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.53
+
+## v2027.1.52 · 2026-12-26 · unspecified · original
+
+# StageDesk 2027.1.52
+
+## Français
+
+- **Gate et compresseur Yamaha TF ↔ DM3 ou DM3 Standard.** Le mode complet propose les deux traitements dans le même export, avec correspondance par voie. Après accord, le gate reprend le seuil, l’activation et la profondeur finie. Vers TF, l’attaque et le maintien sont aussi proposés aux crans compatibles. Le rapport indique les durées conservées et les profondeurs infinies qui restent à ajuster.
+- **Compresseur DM3 vers dLive et Avantis.** Un ratio source codé 255 est explicite et laisse le ratio Director en place. Lorsque l’ancien gain de destination n’est lisible qu’en code natif, le rapport affiche ce code et indique le cran proposé ou la valeur conservée.
+- **Vérifications.** TF Editor et DM3 Editor ont rappelé deux scènes dans chaque sens sur les témoins DM3, DM3 Standard et TF5. Les nouvelles mentions Director ont été contrôlées sur fichiers dLive S7000 v14 et Avantis Bridge-5. Les rappels Director correspondants et les essais sur signal et sur console restent à faire.
+
+## English
+
+- **Yamaha TF ↔ DM3 or DM3 Standard gate and compressor.** Full conversion offers both processors in a single export with channel mapping. After approval, StageDesk transfers the gate threshold, enabled state and finite range. For TF destinations, it also offers compatible attack and hold steps. The report lists retained timing values and infinite ranges that need manual review.
+- **DM3 compressor to dLive and Avantis.** The report identifies source ratio code 255 and confirms that the Director ratio is retained. If the previous destination gain can only be read as a native code, the report shows the code and identifies the proposed step or retained value.
+- **Verification.** TF Editor and DM3 Editor recalled two scenes in each direction on the DM3, DM3 Standard and TF5 test routes. The updated Director report was checked against dLive S7000 v14 and Avantis Bridge-5 files. The corresponding Director recalls, signal tests and console checks remain pending.
+
+Source : https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.52
+
+## v2027.1.51 · 2026-12-26 · unspecified · original
+
+# StageDesk 2027.1.51
+
+## Français
+
+- **Compresseur Yamaha TF vers DM3 et DM3 Standard.** Le mode complet propose les réglages compatibles du compresseur manuel standard, avec correspondance par voie. StageDesk conserve le coude, le KeyIn et les réglages hors sélection de la console de destination. Les ratios TF inconnus, dont le code 255, sont signalés et laissent le ratio DM3 en place.
+- **Rapport PDF.** Le rapport indique comment rappeler les scènes DM3 par numéro. Il donne la durée relue dans le fichier, qui peut être plus précise que celle affichée dans DYN 2.
+- **Périmètre vérifié.** Sur TF5 vers DM3 Standard, deux scènes ont été créées et rappelées dans DM3 Editor hors ligne. Les attaques, relâchements, coude, KeyIn et patch de la voie témoin ont été contrôlés. Le trajet TF3 vers DM3 Standard avec un ratio inconnu a été vérifié sur fichier. Le contrôle sur signal ou sur console reste à faire.
+
+## English
+
+- **Yamaha TF compressor to DM3 and DM3 Standard.** Full conversion offers compatible settings from the standard manual compressor, with per-channel mapping. StageDesk retains the destination knee, Key In and unselected settings. Unknown TF ratios, including code 255, are reported and leave the DM3 ratio unchanged.
+- **PDF report.** The report explains how to recall DM3 scenes by number. It lists the time read back from the file, which may have more decimal places than the DYN 2 display.
+- **Verified scope.** Two scenes were created from a TF5 project and recalled on the DM3 Standard model in offline DM3 Editor. Attack, release, knee, Key In and the tested input patch were checked. TF3 to DM3 Standard with an unknown ratio was verified on file. Signal and hardware checks remain pending.
+
+Source : https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.51
+
+## v2027.1.50 · 2026-12-26 · unspecified · original
+
+# StageDesk 2027.1.50
+
+## Français
+
+- **Compresseur DM3 et DM3 Standard vers Yamaha TF.** Le mode complet propose les réglages compatibles du compresseur standard mono. Le coude, le détecteur et les réglages hors sélection restent ceux du TF. Un ratio DM3 codé 255 est signalé et le ratio TF est conservé.
+- **Attaque TF5 vers dLive v14 et Avantis Bridge-5.** L’aperçu peut proposer 18,6 ms à partir de 19 ms même si l’ancienne attaque Manual RMS de destination est hors table. Le PDF garde le code natif précédent. Une attaque de 20 ms sans cran attesté conserve le réglage de destination.
+- **Finalisation des exports Windows.** Si un verrou temporaire empêche le déplacement du dossier de préparation, StageDesk réessaie brièvement la même opération. Un dossier de destination existant est préservé.
+- **Vérification.** Deux scènes DM3 ont été relues dans un fichier TF5 exporté. Des essais sur fichiers couvrent aussi TF3, dLive S7000 v14 et Avantis Bridge-5. Les nouveaux rappels dans TF Editor ou Director et les essais sur console restent à faire.
+
+## English
+
+- **DM3 and DM3 Standard compressor to Yamaha TF.** Full conversion offers compatible settings from the standard mono compressor. The TF knee, detector and unselected settings are preserved. A DM3 ratio stored as code 255 is reported and the TF ratio is retained.
+- **TF5 attack to dLive v14 and Avantis Bridge-5.** The preview can offer 18.6 ms from 19 ms even when the previous Manual RMS attack is unlisted. The PDF keeps the previous native code. A 20 ms source without a verified step leaves the destination setting unchanged.
+- **Windows export finalization.** If a temporary file lock prevents the export folder from being moved, StageDesk briefly retries the same operation. An existing destination folder is preserved.
+- **Verification.** Two DM3 scenes were read back from an exported TF5 file. File tests also cover TF3, dLive S7000 v14 and Avantis Bridge-5. The new TF Editor and Director recalls and console checks remain pending.
+
+**Disponibilité / Availability**
+
+Windows x64 2027.1.50. macOS reste disponible / is still available at [2027.1.30](https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.30).
+
+Source : https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.50
+
+## v2027.1.49 · 2026-12-25 · unspecified · original
+
+# StageDesk 2027.1.49
+
+## Français
+
+- **Relâchement vers dLive et Avantis.** Un bloc Manual RMS reconnu accepte un cran attesté après accord, même si StageDesk ne sait pas lire l’ancienne durée. Le code natif précédent reste visible dans l’aperçu et le PDF.
+- **Départs sans correspondance.** Le rapport indique les codes de prélèvement dLive et, sur Avantis Bridge-5, le prélèvement et le code natif du panoramique si ce dernier réglage est sélectionné.
+- **Vérification.** Deux scènes du même projet commun QL5 ont été relues sur dLive S7000 v14 et Avantis Bridge-5 avec 187 → 184 ms et 197 → 200 ms. Le mix courant, les protections et les scènes hors sélection ont été préservés. Ces copies restent à rappeler dans Director et à vérifier sur console.
+
+## English
+
+- **Release transfer to dLive and Avantis.** A recognized Manual RMS block can use a verified time after approval, even when StageDesk cannot decode the previous time. The old native code remains visible in the preview and PDF.
+- **Unmapped sends.** The report shows dLive pickoff codes and, on Avantis Bridge-5, the pickoff and native pan code when pan is selected.
+- **Verification.** Two scenes from one QL5 common project were read back on dLive S7000 v14 and Avantis Bridge-5 with 187 → 184 ms and 197 → 200 ms. The current mix, recall protections and unselected scenes were preserved. These copies still require Director recall and console verification.
+
+**Disponibilité / Availability**
+
+Windows x64 2027.1.49. macOS reste disponible / is still available at [2027.1.30](https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.30).
+
+Source : https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.49
+
 ## v2027.1.48 · 2026-12-25 · unspecified · original
 
 # StageDesk 2027.1.48
