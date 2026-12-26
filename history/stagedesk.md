@@ -1,5 +1,23 @@
 # StageDesk — Notes de version / Release notes
 
+## v2027.1.58 · 2026-12-26 · unspecified · original
+
+# StageDesk 2027.1.58
+
+## Français
+
+- **Coupe-bas Yamaha CL/QL.** Les fréquences vérifiées à 85, 100 et 112 Hz sont lues et transférées exactement. Pour une source à 115 Hz, les crans vérifiés 112 et 118 Hz sont proposés. Les réglages hors sélection, dont la pente de destination sur ces trajets, sont conservés. QL Editor hors ligne a confirmé 112 Hz sur une copie WING et trois scènes DM3 vers QL1 à 80, 85 et 80 Hz, avec le patch Input 4 en place.
+- **Noms et réglages par scène.** L’aperçu permet de corriger les noms d’entrée abrégés, y compris dans les lots DiGiCo. Si les correspondances sont revues, les choix de nom et de fréquence toujours applicables sont conservés. Un nouvel accord est nécessaire avant l’export. DM3 Editor hors ligne a confirmé deux noms distincts sur deux scènes WING vers DM3 Standard avec IN 9 préservé.
+- **Départs Avantis.** Entre Bridge-3 et Bridge-5, un départ post-fader peut être repris après accord si le niveau est transférable. Un départ source pré-fader, le point global du bus et le panoramique restent à vérifier selon le projet de destination. Les témoins Aux stéréo et Matrix mono ont été relus sur fichier. Le rappel de ces nouveaux départs dans Director et les essais sur console physique restent à faire.
+
+## English
+
+- **Yamaha CL/QL high-pass filters.** Verified frequencies of 85, 100 and 112 Hz can be read and transferred exactly. For a 115 Hz source, the preview offers the verified 112 and 118 Hz steps. Settings outside the selection, including the destination slope on these routes, are preserved. Offline QL Editor confirmed 112 Hz on an export from WING and three DM3-to-QL1 scenes at 80, 85 and 80 Hz, with the Input 4 patch retained.
+- **Per-scene names and settings.** The preview allows editing abbreviated input names, including in DiGiCo batches. When mappings are revisited, applicable name and frequency choices are retained. The revised preview requires approval before export. Offline DM3 Editor confirmed two distinct names in two scenes from WING to DM3 Standard, with IN 9 preserved.
+- **Avantis sends.** Between Bridge-3 and Bridge-5, a post-fader send can be copied after approval if its level is transferable. For a pre-fader source send, verify the retained destination tap, global bus point and pan in the venue project. Stereo Aux and mono Matrix witnesses were read back from the files. Recall of the newly transferred sends in Director and physical-console checks are still pending.
+
+Source : https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.58
+
 ## v2027.1.57 · 2026-12-26 · unspecified · original
 
 # StageDesk 2027.1.57
