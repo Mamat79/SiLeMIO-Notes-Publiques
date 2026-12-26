@@ -1,5 +1,16 @@
 [
   {
+    "releaseId": "498001833",
+    "tag": "v2027.1.55",
+    "source": "https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.55",
+    "publishedAt": "2026-12-26T03:34:15Z",
+    "observedAt": "2026-12-26T03:37:08.404Z",
+    "locale": "original",
+    "platform": "unspecified",
+    "text": "# StageDesk 2027.1.55\n\n## Français\n\n- **Départs à faible niveau vers WING.** Dans les exports sur fichier compatibles, StageDesk propose le cran fini vérifié à −89,5 dB au lieu d’écrire un niveau que WING Edit peut rappeler à −∞. Un vrai silence source est conservé.\n- **Aperçu et rapport.** L’aperçu demande l’accord et affiche les niveaux avec l’unité dB. Le PDF FR/EN donne les valeurs source et exportées et classe les écarts numériques.\n- **Vérifications.** WING Edit 3.3.3 hors ligne a rappelé et réexporté les témoins X32/M32, TF5 et DM5 Compact. Le moteur a aussi vérifié le patch, l’activation et les départs hors sélection. Les essais sur console physique restent à faire.\n\n## English\n\n- **Quiet sends to WING.** For compatible file exports, StageDesk offers the verified finite step of −89.5 dB where WING Edit would otherwise recall a lower tested value as −∞. Source silence is preserved.\n- **Preview and report.** The preview asks for approval and displays levels in dB. The French and English PDFs show the source and exported values and group numerical differences.\n- **Verification.** Offline WING Edit 3.3.3 recalled and re-exported the X32/M32, TF5 and DM5 Compact examples. Structural tests also checked patching, enabled states and unselected sends. Physical-console checks remain pending.",
+    "contentSha256": "c484975521c905e34b360c15758f430f801132f9431ee4ae26bdc84fddef3645"
+  },
+  {
     "releaseId": "497977150",
     "tag": "v2027.1.54",
     "source": "https://github.com/Mamat79/StageDesk/releases/tag/v2027.1.54",
